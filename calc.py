@@ -1,26 +1,30 @@
+while True:
+    num1 = float(input("Enter first number: "))
+    num2 = float(input("Enter second number: "))
+    operation = input("Enter operation (+, -, *, /, quit): ").lower().strip()
 
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
-operation = input("Enter operation (+, -, *, /): ").lower().strip()
+    if operation == "quit":
+        print("Calculator closed. Thank you!")
+        break
 
-if operation == "+" or operation == "add":
-    result = num1 + num2
-    print("Result:", result)
-
-elif operation == "-" or operation == "subtract":
-    result = num1 - num2
-    print("Result:", result)
-
-elif operation == "*" or operation == "multiply":
-    result = num1 * num2
-    print("Result:", result)
-
-elif operation == "/" or operation == "divide":
-    if num2 == 0:
-        print("Error: Division by zero is not allowed.")
-    else:
-        result = num1 / num2
+    elif operation == "+" or operation == "add":
+        result = num1 + num2
         print("Result:", result)
 
-else:
-    print("Error: Unknown operation.")
+    elif operation == "-" or operation == "subtract":
+        result = num1 - num2
+        print("Result:", result)
+
+    elif operation == "*" or operation == "multiply":
+        result = num1 * num2
+        print("Result:", result)
+
+    elif operation == "/" or operation == "divide":
+        if num2 == 0:
+            print("Error: Division by zero is not allowed.")
+        else:
+            result = num1 / num2
+            print("Result:", result)
+
+    else:
+        print("Error: Unknown operation.")
